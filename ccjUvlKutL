@@ -1,0 +1,16 @@
+```python
+import random
+
+options = ["A", "B", "C", "D"]
+
+question = "What is the capital of France?"
+answer = "B"
+
+random.shuffle(options)
+
+print(question)
+for i, option in enumerate(options):
+    print(f"{chr(65 + i)}. {option}")
+
+print(f"Answer: {answer}")
+```
